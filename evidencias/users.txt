@@ -1,0 +1,6 @@
+user
+msfadmin
+admin
+root
+root123
+admin123
